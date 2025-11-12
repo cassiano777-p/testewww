@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site de Cassiano</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+        nav a:hover {
+            background-color: #007bff;
+        }
+        section {
+            padding: 20px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .card {
+            background-color: white;
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 600px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bem-vindo ao Meu Site</h1>
+        <p>Desenvolvido com HTML e CSS</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="sobre">
+        <div class="card">
+            <h2>Sobre Mim</h2>
+            <p>Olá! Meu nome é Cassiano e sou estudante de Desenvolvimento de Sistemas. Este é o meu primeiro site criado com HTML e CSS.</p>
+            <img src="https://picsum.photos/600/300" alt="Imagem exemplo">
+        </div>
+    </section>
+
+    <section id="projetos">
+        <div class="card">
+            <h2>Meus Projetos</h2>
+            <ul>
+                <li>Site em HTML e CSS</li>
+                <li>Calculadora em JavaScript</li>
+                <li>Aplicativo de Tarefas</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="card">
+            <h2>Contato</h2>
+            <p>Email: cassianodev@example.com</p>
+            <p>GitHub: <a href="https://github.com/seuusuario" target="_blank">github.com/seuusuario</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 - Dev por Cassiano</p>
+    </footer>
+</body>
+</html>
